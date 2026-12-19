@@ -6,6 +6,8 @@
   "context 256K",
   "context 27K",
   "context 400K",
-  "context 54K"
+  "context 54K",
+  "quantity 1-200 seat",
+  "range 1-200"
  ]
 }
